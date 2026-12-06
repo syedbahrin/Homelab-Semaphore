@@ -11,7 +11,7 @@
     - name: Display operating system
       ansible.builtin.debug:
         msg: "{{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version'] }}"
-    
+
     - name: Check uptime
       ansible.builtin.command: uptime
       register: server_uptime
